@@ -1,0 +1,5 @@
+"scenario","assumed exposure usd","assumed peg price","loss_usd"
+"Mild",1000000,0.99,10000
+"Moderate",1000000,0.95,50000
+"Severe",1000000,0.87,130000
+"Extreme",1000000,0.5,5e+05

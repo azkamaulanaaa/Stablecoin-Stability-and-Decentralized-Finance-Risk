@@ -1,0 +1,5 @@
+measure,value,unit,provenance
+USDC,-23.09523809523809,percent market capitalization change,Direct arithmetic or count; independent arithmetic check (not R output)
+USDT,12.3943661971831,percent market capitalization change,Direct arithmetic or count; independent arithmetic check (not R output)
+BUSD,-25.490196078431374,percent market capitalization change,Direct arithmetic or count; independent arithmetic check (not R output)
+DAI,2.0,percent market capitalization change,Direct arithmetic or count; independent arithmetic check (not R output)
